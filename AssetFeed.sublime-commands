@@ -1,0 +1,14 @@
+[
+    {
+        "caption": "AssetFeed: Check AI Text",
+        "command": "assetfeed_check"
+    },
+    {
+        "caption": "AssetFeed: Settings",
+        "command": "edit_settings",
+        "args": {
+            "base_file": "${packages}/AssetFeed/AssetFeed.sublime-settings",
+            "default": "{\n\t\"api_key\": \"$0\"\n}\n"
+        }
+    }
+]

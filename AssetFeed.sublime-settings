@@ -1,0 +1,8 @@
+{
+    // Your AssetFeed API key. Create one at https://assetfeed.com/api-keys.
+    // When empty, the ASSETFEED_API_KEY environment variable is used.
+    "api_key": "",
+
+    // Seconds to wait for the response.
+    "timeout": 60
+}
