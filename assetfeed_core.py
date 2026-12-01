@@ -10,6 +10,8 @@ import urllib.error
 import urllib.request
 
 ENDPOINT = "https://api.assetfeed.com/api/v1/ai-detector/checks"
+# Cloudflare rejects the default Python-urllib agent (403, error 1010).
+USER_AGENT = "sublime-assetfeed/1.0.1"
 
 NO_KEY = "Add your AssetFeed API key in AssetFeed.sublime-settings or set ASSETFEED_API_KEY."
 NOTHING = "There is no text to check."
@@ -155,6 +157,7 @@ def check(api_key, paras, timeout=60, opener=urllib.request.urlopen):
         "Authorization": "Bearer " + api_key,
         "Content-Type": "application/json",
         "Accept": "application/json",
+        "User-Agent": USER_AGENT,
     })
     try:
         with opener(request, timeout=timeout) as response:

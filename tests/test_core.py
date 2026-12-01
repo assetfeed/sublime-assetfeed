@@ -66,6 +66,7 @@ class CoreTest(unittest.TestCase):
 
         def opener(request, timeout):
             seen["auth"] = request.get_header("Authorization")
+            seen["ua"] = request.get_header("User-agent")
             seen["body"] = json.loads(request.data)
             seen["url"] = request.full_url
             return FakeResponse(200, OK)
@@ -74,6 +75,8 @@ class CoreTest(unittest.TestCase):
         result, err = core.check("k-test", paras, 5, opener)
         self.assertIsNone(err)
         self.assertEqual(seen["auth"], "Bearer k-test")
+        self.assertEqual(seen["ua"], core.USER_AGENT)
+        self.assertRegex(seen["ua"], r"^sublime-assetfeed/\d+\.\d+\.\d+$")
         self.assertEqual(seen["body"], {"text": "first\nsecond"})
         self.assertEqual(seen["url"], core.ENDPOINT)
 
