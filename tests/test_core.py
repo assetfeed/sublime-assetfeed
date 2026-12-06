@@ -9,7 +9,7 @@ import urllib.error
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-import assetfeed_core as core
+from assetfeed_lib import core
 
 OK = json.dumps({"success": True, "data": {
     "status": "ok", "verdict": "AI", "ai_fraction": 0.6, "words": 120,

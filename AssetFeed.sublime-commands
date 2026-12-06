@@ -4,7 +4,7 @@
         "command": "assetfeed_check"
     },
     {
-        "caption": "AssetFeed: Settings",
+        "caption": "Preferences: AssetFeed Settings",
         "command": "edit_settings",
         "args": {
             "base_file": "${packages}/AssetFeed/AssetFeed.sublime-settings",

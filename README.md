@@ -7,7 +7,7 @@ Requires Sublime Text 4.
 ## Use
 
 1. Create an API key at [assetfeed.com/api-keys](https://assetfeed.com/api-keys?utm_source=sublime-assetfeed&utm_medium=readme).
-2. Run **AssetFeed: Settings** from the command palette and set `api_key`. Instead of the setting, you can set the `ASSETFEED_API_KEY` environment variable before starting Sublime Text.
+2. Run **Preferences: AssetFeed Settings** from the command palette and set `api_key`. Instead of the setting, you can set the `ASSETFEED_API_KEY` environment variable before starting Sublime Text.
 3. Open the command palette and run **AssetFeed: Check AI Text**. With a selection, the first selected region is checked. Without one, the whole file is checked.
 4. The output panel shows the AI-written share, the verdict and the lines of each paragraph the detector flagged as AI-written or unsure.
 

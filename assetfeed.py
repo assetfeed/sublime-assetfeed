@@ -4,7 +4,7 @@ import threading
 import sublime
 import sublime_plugin
 
-from . import assetfeed_core as core
+from .assetfeed_lib import core
 
 SETTINGS = "AssetFeed.sublime-settings"
 PANEL = "assetfeed"
